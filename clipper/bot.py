@@ -14,7 +14,7 @@ from pathlib import Path
 import requests
 
 from . import auth, chat, publish, rules, sources, uploader
-from .pipeline import run_pipeline
+from .pipeline import run_pipeline, run_highlights
 from .util import slugify
 
 # Читаем bot.env до того, как возьмём токен из окружения.
@@ -157,7 +157,7 @@ def send_clip(chat_id: int, path: Path, meta: dict) -> None:
 def handle_job(job: tuple) -> None:
     kind, chat_id, payload = job
     if kind == "clip":
-        send_text(chat_id, "Скачиваю и режу нарезку...")
+        send_text(chat_id, "Скачиваю и делаю вертикаль...")
         meta: dict = {"url": payload}
         path = run_pipeline(url=payload, out_dir=OUT / "bot", meta_out=meta)
         send_clip(chat_id, path, meta)
@@ -167,9 +167,9 @@ def handle_job(job: tuple) -> None:
         platform, channel, limit = payload
         clips = sources.fetch(platform, channel, limit)
         if not clips:
-            send_text(chat_id, "Клипов не нашлось.")
+            send_text(chat_id, "Клипы не найдены.")
             return
-        send_text(chat_id, f"{channel}: {len(clips)} клипов, поехали.")
+        send_text(chat_id, f"{channel}: {len(clips)} клипов, нарезаю.")
         payout = rules.by_login(channel)
         for clip in clips:
             try:
@@ -184,9 +184,64 @@ def handle_job(job: tuple) -> None:
                     meta["payout_name"] = payout["name"]
                 send_clip(chat_id, path, meta)
             except Exception as exc:
-                send_text(chat_id, f"Сбой на {clip['id']}: {exc}")
+                send_text(chat_id, f"Ошибка на {clip['id']}: {exc}")
         return
 
+    if kind == "highlights":
+        url, top, length, max_minutes = payload
+        send_text(chat_id, f"Ищу моменты из стрима... (top={top}, {int(length)}с)")
+        paths = run_highlights(
+            url=url,
+            out_dir=OUT / "bot",
+            top=top,
+            length=length,
+            max_minutes=max_minutes,
+            model="medium",
+            language="ru",
+        )
+        if not paths:
+            send_text(chat_id, "Не нашёл хорошие моменты.")
+            return
+        for path in paths:
+            meta = {"url": url, "title": path.stem, "channel": "", "kind": "highlight"}
+            send_clip(chat_id, path, meta)
+        return
+
+    if kind == "recent":
+        platform, channel, top, length = payload
+        videos = sources.fetch(platform, channel, 1, kind="videos")
+        if not videos:
+            send_text(chat_id, f"Не нашёл свежий стрим/VOD для {channel}.")
+            return
+        vod = videos[0]
+        send_text(
+            chat_id,
+            f"Нашёл свежий VOD: {vod.get('title','')[:120]}
+{vod['url']}
+Нарезаю моменты...",
+        )
+        paths = run_highlights(
+            url=vod["url"],
+            out_dir=OUT / "bot",
+            top=top,
+            length=length,
+            max_minutes=60.0,
+            model="medium",
+            language="ru",
+            name_hint=f"{channel}-vod",
+        )
+        if not paths:
+            send_text(chat_id, "Не нашёл моменты в этом VOD.")
+            return
+        payout = rules.by_login(channel)
+        for path in paths:
+            meta = dict(vod)
+            meta["kind"] = "highlight"
+            if payout:
+                meta["payout_caption"] = rules.caption_for(payout)
+                meta["payout_name"] = payout["name"]
+            send_clip(chat_id, path, meta)
+        return
 
 def worker() -> None:
     while True:
@@ -375,19 +430,21 @@ def on_callback(cb: dict) -> None:
         )
 
 
-HELP = """Привет. Я режу стримы на вертикальные клипы.
+HELP = """Привет. Я делаю вертикальные клипы с субтитрами.
 
-Сначала пришли пароль — до этого бот молчит. /logout — отозвать доступ.
+Сначала пришли пароль - без этого я молчу. /logout - отозвать доступ.
 
-/chat — включить чат с агентом, /stopchat — выключить
-/clip <url> — один клип Twitch/Kick
-/batch <twitch|kick> <канал> <сколько> — пачка клипов
-/rules — таблица выплат; /rules <имя> — детали
-/caption <имя> — готовое описание для публикации
-/status — сколько клипов в работе
-/id — твой chat id
+/chat - общение в чате, /stopchat - выключить
+/clip <url> - нарезать клип Twitch/Kick/YouTube
+/batch <twitch|kick> <канал> <сколько> - пачка готовых клипов
+/highlights <url> [top] [len] [max_min] - нарезать моменты из стрима/VOD
+/recent <twitch|kick> <канал> [top] [len] - взять свежий VOD и нарезать моменты
+/rules - таблица выплат; /rules <имя> - детали
+/caption <имя> - готовое описание для публикации
+/status - сколько клипов в работе
+/id - твой chat id
 
-После рендера присылаю видео с кнопками ✅/❌."""
+После рендера пришлю видео с кнопками ✅/❌."""
 
 
 def rules_text(name: str | None = None) -> str:
@@ -493,8 +550,40 @@ def handle_message(msg: dict) -> None:
             send_text(chat_id, "Платформа: twitch или kick.")
             return
         JOBS.put(("batch", chat_id, (platform, channel, limit)))
-        send_text(chat_id, f"В очереди: {channel} x{limit}.")
-    elif chat.is_active(chat_id):
+        send_text(chat_id, f"В очередь: {channel} x{limit}.")
+    elif text.startswith("/highlights"):
+        parts = text.split()
+        if len(parts) < 2:
+            send_text(chat_id, "Формат: /highlights <url> [top=3] [len=25] [max_min=60]")
+            return
+        url = parts[1].strip()
+        try:
+            top = max(1, min(8, int(parts[2]))) if len(parts) > 2 else 3
+            length = float(parts[3]) if len(parts) > 3 else 25.0
+            max_minutes = float(parts[4]) if len(parts) > 4 else 60.0
+        except ValueError:
+            send_text(chat_id, "Числа неверные. Формат: /highlights <url> [top] [len] [max_min]")
+            return
+        JOBS.put(("highlights", chat_id, (url, top, length, max_minutes)))
+        send_text(chat_id, f"В очередь: нарежу {top} моментов по ~{int(length)}с.")
+    elif text.startswith("/recent"):
+        parts = text.split()
+        if len(parts) < 3:
+            send_text(chat_id, "Формат: /recent twitch xqc [top=3] [len=25]")
+            return
+        platform, channel = parts[1].lower(), parts[2]
+        if platform not in ("twitch", "kick"):
+            send_text(chat_id, "Платформа: twitch или kick.")
+            return
+        try:
+            top = max(1, min(8, int(parts[3]))) if len(parts) > 3 else 3
+            length = float(parts[4]) if len(parts) > 4 else 25.0
+        except ValueError:
+            send_text(chat_id, "Числа неверные. Формат: /recent twitch xqc [top] [len]")
+            return
+        JOBS.put(("recent", chat_id, (platform, channel, top, length)))
+        send_text(chat_id, f"В очередь: свежий VOD {channel}, нарежу {top} моментов.")
+    elif chat.is_active(chat_id):    elif chat.is_active(chat_id):
         username = ((msg.get("from") or {}).get("username") or "").strip()
         message_id = chat.append(chat_id, text, username)
         send_text(chat_id, f"Принял ✓ #{message_id} — передаю агенту.")

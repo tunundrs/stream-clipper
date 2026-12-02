@@ -104,8 +104,91 @@ def kick_clips(channel: str, limit: int = 5) -> list[dict]:
     return clips[:limit]
 
 
-def fetch(platform: str, channel: str, limit: int = 5) -> list[dict]:
+def twitch_videos(login: str, limit: int = 5) -> list[dict]:
+    """Fetch recent Twitch VODs/archives for a channel."""
+    login = _clean_login(login)
+    limit = max(1, min(20, int(limit)))
+    query = (
+        "query{user(login:\"%s\"){videos(first:%d,sort:TIME,type:ARCHIVE){edges{node{"
+        "id title lengthSeconds viewCount createdAt game{name}"
+        "}}}}}" % (login, limit)
+    )
+    data = _post_json(
+        TWITCH_GQL, {"query": query}, {"Client-ID": TWITCH_CLIENT_ID}
+    )
+    if data.get("errors"):
+        raise RuntimeError(f"twitch gql: {data['errors'][0].get('message')}")
+    user = (data.get("data") or {}).get("user")
+    if not user:
+        raise RuntimeError(f"twitch channel not found: {login}")
+    items = []
+    for edge in (user.get("videos") or {}).get("edges") or []:
+        node = edge.get("node") or {}
+        vid = node.get("id")
+        if not vid:
+            continue
+        items.append(
+            {
+                "platform": "twitch",
+                "type": "video",
+                "id": vid,
+                "url": f"https://www.twitch.tv/videos/{vid}",
+                "title": node.get("title") or "",
+                "duration": node.get("lengthSeconds") or 0,
+                "views": node.get("viewCount") or 0,
+                "created_at": node.get("createdAt"),
+                "game": ((node.get("game") or {}).get("name")) or "",
+                "channel": login,
+            }
+        )
+    return items[:limit]
+
+
+def kick_videos(channel: str, limit: int = 5) -> list[dict]:
+    """Fetch recent Kick VODs for a channel."""
+    channel = _clean_login(channel)
+    limit = max(1, min(20, int(limit)))
+    # Kick public API shape may vary; handle common fields.
+    try:
+        data = _get_json(f"https://kick.com/api/v2/channels/{channel}/videos")
+    except Exception:
+        data = {}
+    raw = data if isinstance(data, list) else (data.get("videos") or data.get("data") or [])
+    items = []
+    for item in raw[:limit]:
+        vid = item.get("id") or item.get("video", {}).get("id")
+        slug = item.get("slug") or item.get("video", {}).get("slug") or vid
+        url = item.get("source") or item.get("video_url") or item.get("url")
+        if not url and slug:
+            url = f"https://kick.com/{channel}/videos/{slug}"
+        if not url:
+            continue
+        duration = item.get("duration") or item.get("video", {}).get("duration") or 0
+        items.append(
+            {
+                "platform": "kick",
+                "type": "video",
+                "id": str(vid or slug or ""),
+                "url": url,
+                "title": item.get("session_title") or item.get("title") or "",
+                "duration": duration,
+                "views": item.get("views") or item.get("view_count") or 0,
+                "created_at": item.get("created_at") or item.get("start_time"),
+                "game": ((item.get("category") or {}).get("name")) or "",
+                "channel": channel,
+            }
+        )
+    return items[:limit]
+
+
+def fetch(platform: str, channel: str, limit: int = 5, kind: str = "clips") -> list[dict]:
     platform = platform.lower()
+    kind = (kind or "clips").lower()
+    if kind in ("videos", "vods", "vod", "recent"):
+        if platform == "twitch":
+            return twitch_videos(channel, limit)
+        if platform == "kick":
+            return kick_videos(channel, limit)
     if platform == "twitch":
         return twitch_clips(channel, limit)
     if platform == "kick":
