@@ -14,8 +14,7 @@ from .util import ROOT, ffmpeg, run, slugify
 def description_text(entry: dict) -> str:
     """Return the exact streamer caption line - nothing extra."""
     caption = rules.caption_for(entry).strip()
-    return (caption + "
-") if caption else ""
+    return (caption + "\n") if caption else ""
 
 def write_description(video_path: Path, entry: dict) -> Path:
     """Put a ready-to-paste description next to the approved clip."""
