@@ -1,0 +1,22 @@
+{
+  "profiles": [
+    {
+      "id": "email1-youtube-streamer1",
+      "streamer": "StreamerName",
+      "platform": "youtube",
+      "login": "@channel",
+      "credential_ref": "YT_UPLOAD_1",
+      "dedicated": true,
+      "enabled": true
+    },
+    {
+      "id": "email1-tiktok-streamer1",
+      "streamer": "StreamerName",
+      "platform": "tiktok",
+      "login": "@channel",
+      "credential_ref": "POSTIZ_API_KEY",
+      "dedicated": true,
+      "enabled": true
+    }
+  ]
+}

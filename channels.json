@@ -1,0 +1,923 @@
+{
+  "streamers": [
+    {
+      "name": "Mellstroy",
+      "telegram": "https://t.me/mellstroytiktok/178",
+      "accounts": [
+        {
+          "platform": "kick",
+          "login": "mellstroy",
+          "display_name": "mellstroy",
+          "followers": 1187196,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "mellstroy",
+          "display_name": "mellstroy",
+          "followers": 584086,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "mellstroy981",
+          "display_name": "mellstroy981",
+          "followers": 63671,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "mellstroy_live281",
+          "display_name": "mellstroy_live281",
+          "followers": 11224,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "mellstroygame_72",
+          "display_name": "mellstroygame_72",
+          "followers": 3917,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "kick",
+        "login": "mellstroy",
+        "display_name": "mellstroy",
+        "followers": 1187196,
+        "top_clip_views": 0
+      }
+    },
+    {
+      "name": "Zloy",
+      "telegram": "https://t.me/ZLOYnEdit/7",
+      "accounts": [
+        {
+          "platform": "twitch",
+          "login": "ZLOYn",
+          "display_name": "ZLOYn",
+          "followers": 1440686,
+          "top_clip_views": 97123
+        },
+        {
+          "platform": "twitch",
+          "login": "cloyn1995",
+          "display_name": "CLOYn1995",
+          "followers": 40593,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "paloylive",
+          "display_name": "paloylive",
+          "followers": 10088,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "zloyeugene",
+          "display_name": "ZloyEugene",
+          "followers": 4044,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "zloy",
+          "display_name": "zloy",
+          "followers": 2102,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "twitch",
+        "login": "ZLOYn",
+        "display_name": "ZLOYn",
+        "followers": 1440686,
+        "top_clip_views": 97123
+      }
+    },
+    {
+      "name": "Subo",
+      "telegram": "https://t.me/subo_narezki/610",
+      "accounts": [
+        {
+          "platform": "twitch",
+          "login": "subo8686",
+          "display_name": "subo8686",
+          "followers": 26230,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "Suto",
+          "display_name": "Suto",
+          "followers": 160848,
+          "top_clip_views": 918
+        },
+        {
+          "platform": "twitch",
+          "login": "sreme",
+          "display_name": "sreme",
+          "followers": 30091,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "subo86869",
+          "display_name": "subo86869",
+          "followers": 2834,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "subochgame",
+          "display_name": "SubochGame",
+          "followers": 608,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "twitch",
+        "login": "subo8686",
+        "display_name": "subo8686",
+        "followers": 26230,
+        "top_clip_views": 0
+      }
+    },
+    {
+      "name": "Эвелон",
+      "telegram": "https://t.me/EveloneTiktok",
+      "accounts": [
+        {
+          "platform": "twitch",
+          "login": "evelone2004",
+          "display_name": "evelone2004",
+          "followers": 2636018,
+          "top_clip_views": 499326
+        },
+        {
+          "platform": "twitch",
+          "login": "evelone192",
+          "display_name": "Evelone192",
+          "followers": 2528649,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "leemodopi",
+          "display_name": "Leemodopi",
+          "followers": 736876,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "evelynn",
+          "display_name": "Evelynn",
+          "followers": 6346,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "evelone_stream",
+          "display_name": "Evelone_Stream",
+          "followers": 6011,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "twitch",
+        "login": "evelone2004",
+        "display_name": "evelone2004",
+        "followers": 2636018,
+        "top_clip_views": 499326
+      }
+    },
+    {
+      "name": "Mokrivskyi",
+      "telegram": "https://t.me/mokrivskiytiktok/6",
+      "accounts": [
+        {
+          "platform": "twitch",
+          "login": "mokrivskyi",
+          "display_name": "mokrivskyi",
+          "followers": 1311494,
+          "top_clip_views": 70181
+        },
+        {
+          "platform": "twitch",
+          "login": "mokrivskiy192",
+          "display_name": "mokrivskiy192",
+          "followers": 164891,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "kick",
+          "login": "mokrivskyi",
+          "display_name": "mokrivskyi",
+          "followers": 68271,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "mokrivskiy",
+          "display_name": "mokrivskiy",
+          "followers": 4495,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "krivski_",
+          "display_name": "krivski_",
+          "followers": 91,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "twitch",
+        "login": "mokrivskyi",
+        "display_name": "mokrivskyi",
+        "followers": 1311494,
+        "top_clip_views": 70181
+      }
+    },
+    {
+      "name": "By_Owl",
+      "telegram": "https://t.me/byowl/11738",
+      "accounts": [
+        {
+          "platform": "twitch",
+          "login": "by_Owl",
+          "display_name": "by_Owl",
+          "followers": 750974,
+          "top_clip_views": 128410
+        },
+        {
+          "platform": "twitch",
+          "login": "angryowlcat",
+          "display_name": "AngryOwlCat",
+          "followers": 13727,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "ozzzyowl",
+          "display_name": "OzzzyOwl",
+          "followers": 6354,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "by0wl",
+          "display_name": "By0wl",
+          "followers": 5948,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "ivi_owl",
+          "display_name": "ivi_owl",
+          "followers": 3427,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "twitch",
+        "login": "by_Owl",
+        "display_name": "by_Owl",
+        "followers": 750974,
+        "top_clip_views": 128410
+      }
+    },
+    {
+      "name": "Leva2k",
+      "telegram": "https://t.me/levatiktok/12",
+      "accounts": [
+        {
+          "platform": "twitch",
+          "login": "leva2k",
+          "display_name": "leva2k",
+          "followers": 562371,
+          "top_clip_views": 183556
+        },
+        {
+          "platform": "twitch",
+          "login": "shenpai",
+          "display_name": "Shenpai",
+          "followers": 412151,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "leva",
+          "display_name": "lEVA",
+          "followers": 59448,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "neleva2k",
+          "display_name": "neleva2k",
+          "followers": 27809,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "lev4ak",
+          "display_name": "LEV4AK",
+          "followers": 2145,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "twitch",
+        "login": "leva2k",
+        "display_name": "leva2k",
+        "followers": 562371,
+        "top_clip_views": 183556
+      }
+    },
+    {
+      "name": "Строго",
+      "telegram": "https://t.me/strogotiktok",
+      "accounts": [
+        {
+          "platform": "twitch",
+          "login": "StRoGo",
+          "display_name": "StRoGo",
+          "followers": 2346120,
+          "top_clip_views": 246728
+        },
+        {
+          "platform": "twitch",
+          "login": "strogo1337",
+          "display_name": "StRoGo1337",
+          "followers": 721900,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "stroganov",
+          "display_name": "STROGANOV",
+          "followers": 30086,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "emstrogen",
+          "display_name": "Emstrogen",
+          "followers": 15968,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "kick",
+          "login": "strogo",
+          "display_name": "StRoGo",
+          "followers": 15754,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "twitch",
+        "login": "StRoGo",
+        "display_name": "StRoGo",
+        "followers": 2346120,
+        "top_clip_views": 246728
+      }
+    },
+    {
+      "name": "T2X2",
+      "telegram": "https://t.me/t2xtwitch/5421",
+      "accounts": [
+        {
+          "platform": "twitch",
+          "login": "T2x2",
+          "display_name": "T2x2",
+          "followers": 2443615,
+          "top_clip_views": 223541
+        },
+        {
+          "platform": "twitch",
+          "login": "t2x2live",
+          "display_name": "t2x2live",
+          "followers": 178176,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "sdotty2x",
+          "display_name": "sdotty2x",
+          "followers": 15435,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "t2x2_______",
+          "display_name": "t2x2_______",
+          "followers": 2885,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "kick",
+          "login": "t2x2",
+          "display_name": "T2x2",
+          "followers": 427,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "twitch",
+        "login": "T2x2",
+        "display_name": "T2x2",
+        "followers": 2443615,
+        "top_clip_views": 223541
+      }
+    },
+    {
+      "name": "Lagoda",
+      "telegram": "https://t.me/lagoda1337/4785",
+      "accounts": [
+        {
+          "platform": "twitch",
+          "login": "lagoda1337",
+          "display_name": "lagoda1337",
+          "followers": 233705,
+          "top_clip_views": 1835
+        },
+        {
+          "platform": "twitch",
+          "login": "lagoda",
+          "display_name": "lagoda",
+          "followers": 77949,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "yagodaa",
+          "display_name": "yagodaa",
+          "followers": 7258,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "lajda1",
+          "display_name": "Lajda1",
+          "followers": 4133,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "kick",
+          "login": "lagoda1337",
+          "display_name": "lagoda1337",
+          "followers": 3448,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "twitch",
+        "login": "lagoda1337",
+        "display_name": "lagoda1337",
+        "followers": 233705,
+        "top_clip_views": 1835
+      }
+    },
+    {
+      "name": "Дрейк",
+      "telegram": "https://t.me/drakestudio/7084",
+      "accounts": [
+        {
+          "platform": "twitch",
+          "login": "drakeoffc",
+          "display_name": "drakeoffc",
+          "followers": 1580793,
+          "top_clip_views": 211439
+        },
+        {
+          "platform": "twitch",
+          "login": "ache",
+          "display_name": "Ache",
+          "followers": 539969,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "stakedrake",
+          "display_name": "StakeDrake",
+          "followers": 153773,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "draketyt",
+          "display_name": "draketyt",
+          "followers": 128308,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "afaestudio",
+          "display_name": "afaestudio",
+          "followers": 91299,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "twitch",
+        "login": "drakeoffc",
+        "display_name": "drakeoffc",
+        "followers": 1580793,
+        "top_clip_views": 211439
+      }
+    },
+    {
+      "name": "Stint",
+      "telegram": "https://t.me/thestint/4990",
+      "accounts": [
+        {
+          "platform": "twitch",
+          "login": "Stintik",
+          "display_name": "Stintik",
+          "followers": 1714287,
+          "top_clip_views": 66893
+        },
+        {
+          "platform": "twitch",
+          "login": "stintlive",
+          "display_name": "stintlive",
+          "followers": 151318,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "myaustinwhite",
+          "display_name": "MyAustinWhite",
+          "followers": 33034,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "whoizsaint",
+          "display_name": "WhoizSaint",
+          "followers": 2591,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "thestinkstar",
+          "display_name": "thestinkstar",
+          "followers": 1023,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "twitch",
+        "login": "Stintik",
+        "display_name": "Stintik",
+        "followers": 1714287,
+        "top_clip_views": 66893
+      }
+    },
+    {
+      "name": "5opka",
+      "telegram": "https://t.me/joper5/11507",
+      "accounts": [
+        {
+          "platform": "twitch",
+          "login": "5opka",
+          "display_name": "5opka",
+          "followers": 1072236,
+          "top_clip_views": 71364
+        },
+        {
+          "platform": "twitch",
+          "login": "hopkaplay",
+          "display_name": "hopkaplay",
+          "followers": 43744,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "noopkat",
+          "display_name": "noopkat",
+          "followers": 22337,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "gopka999",
+          "display_name": "gopka999",
+          "followers": 5425,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "5opkautro",
+          "display_name": "5opkautro",
+          "followers": 3799,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "twitch",
+        "login": "5opka",
+        "display_name": "5opka",
+        "followers": 1072236,
+        "top_clip_views": 71364
+      }
+    },
+    {
+      "name": "Kussia",
+      "telegram": "https://t.me/KussiaOfficial/1135",
+      "accounts": [
+        {
+          "platform": "twitch",
+          "login": "kussia88",
+          "display_name": "kussia88",
+          "followers": 1388310,
+          "top_clip_views": 66119
+        },
+        {
+          "platform": "twitch",
+          "login": "bigrussianmum",
+          "display_name": "BIGRUSSIANMUM",
+          "followers": 177622,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "kusa",
+          "display_name": "Kusa",
+          "followers": 53660,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "mjsilvaofficial",
+          "display_name": "MJsilvaOfficial",
+          "followers": 1023,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "skiaofficial",
+          "display_name": "SkiaOfficial",
+          "followers": 655,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "twitch",
+        "login": "kussia88",
+        "display_name": "kussia88",
+        "followers": 1388310,
+        "top_clip_views": 66119
+      }
+    },
+    {
+      "name": "Мафаня",
+      "telegram": "https://t.me/toxiclegion/4407",
+      "accounts": [
+        {
+          "platform": "twitch",
+          "login": "mafanyaking",
+          "display_name": "mafanyaking",
+          "followers": 608528,
+          "top_clip_views": 69983
+        },
+        {
+          "platform": "twitch",
+          "login": "m1fanyas",
+          "display_name": "m1fanyas",
+          "followers": 1240,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "shutanya_live",
+          "display_name": "Shutanya_live",
+          "followers": 724,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "mafanya_373",
+          "display_name": "MAFANYA_373",
+          "followers": 498,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "mafan",
+          "display_name": "Mafan",
+          "followers": 391,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "twitch",
+        "login": "mafanyaking",
+        "display_name": "mafanyaking",
+        "followers": 608528,
+        "top_clip_views": 69983
+      }
+    },
+    {
+      "name": "Rostkfacekid",
+      "telegram": "https://t.me/uglyfacekkk/2176",
+      "accounts": [
+        {
+          "platform": "twitch",
+          "login": "rostikfacekid",
+          "display_name": "rostikfacekid",
+          "followers": 1155227,
+          "top_clip_views": 59251
+        },
+        {
+          "platform": "twitch",
+          "login": "kostikfacekidd",
+          "display_name": "kostikfacekidd",
+          "followers": 90,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "rostikfecekid",
+          "display_name": "rostikfecekid",
+          "followers": 16,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "rostiknofacekidd",
+          "display_name": "rostiknofacekidd",
+          "followers": 11,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "rostikfacekidqq1",
+          "display_name": "rostikfacekidqq1",
+          "followers": 9,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "twitch",
+        "login": "rostikfacekid",
+        "display_name": "rostikfacekid",
+        "followers": 1155227,
+        "top_clip_views": 59251
+      }
+    },
+    {
+      "name": "Meritus",
+      "telegram": "https://t.me/mer1tus/613",
+      "accounts": [
+        {
+          "platform": "twitch",
+          "login": "zakharww",
+          "display_name": "zakharww",
+          "followers": 0,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "Meritorious",
+          "display_name": "Meritorious",
+          "followers": 8740,
+          "top_clip_views": 1035
+        },
+        {
+          "platform": "twitch",
+          "login": "meksitus",
+          "display_name": "meksitus",
+          "followers": 5686,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "metritis",
+          "display_name": "METRITIS",
+          "followers": 4571,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "mer1ins",
+          "display_name": "梅林__",
+          "followers": 2066,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "megitus",
+          "display_name": "Megitus",
+          "followers": 1267,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "twitch",
+        "login": "zakharww",
+        "display_name": "zakharww",
+        "followers": 0,
+        "top_clip_views": 0
+      }
+    },
+    {
+      "name": "Mellsher",
+      "telegram": "https://t.me/mellsher/6584",
+      "accounts": [
+        {
+          "platform": "twitch",
+          "login": "mellsher",
+          "display_name": "mellsher",
+          "followers": 102683,
+          "top_clip_views": 23228
+        },
+        {
+          "platform": "twitch",
+          "login": "melishe",
+          "display_name": "Melishe",
+          "followers": 3217,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "melashe",
+          "display_name": "Melashe",
+          "followers": 668,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "hellsheep",
+          "display_name": "Hellsheep",
+          "followers": 538,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "mellsher_228",
+          "display_name": "mellsher_228",
+          "followers": 377,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "twitch",
+        "login": "mellsher",
+        "display_name": "mellsher",
+        "followers": 102683,
+        "top_clip_views": 23228
+      }
+    },
+    {
+      "name": "Lida",
+      "telegram": "https://t.me/mudotalida/6530",
+      "accounts": [
+        {
+          "platform": "twitch",
+          "login": "Lida_stream",
+          "display_name": "Lida_stream",
+          "followers": 193106,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "lidakor",
+          "display_name": "LidaKor",
+          "followers": 14775,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "lidia",
+          "display_name": "Lidia",
+          "followers": 8647,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "linahdr",
+          "display_name": "LinaHDR",
+          "followers": 4623,
+          "top_clip_views": 0
+        },
+        {
+          "platform": "twitch",
+          "login": "lidashil",
+          "display_name": "liDASHil",
+          "followers": 1047,
+          "top_clip_views": 0
+        }
+      ],
+      "best": {
+        "platform": "twitch",
+        "login": "Lida_stream",
+        "display_name": "Lida_stream",
+        "followers": 193106,
+        "top_clip_views": 0
+      }
+    }
+  ]
+}

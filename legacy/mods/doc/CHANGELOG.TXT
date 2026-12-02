@@ -1,0 +1,13 @@
+MODSYSTEM 1.07 - changelog (archive)
+
+1999-11-30  Initial private sketch of the hook table.
+1999-12-01  Build abandoned; loader never shipped.
+2000-02-14  Notes moved to text-only archive. No binaries kept.
+
+Known missing pieces (never implemented):
+  - splash_override bitmap loader
+  - soundbank remap table parser
+  - savegame version guard wrapper
+  - checksum verification before patching
+
+This project has no active maintainer and no usable release.

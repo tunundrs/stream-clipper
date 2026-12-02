@@ -1,0 +1,3 @@
+Modloader for 1999 games
+Status: archived / unmaintained
+Last touched: 2001-ish notes, migrated to git for backup only.

@@ -1,0 +1,23 @@
+{
+  "streamers": [
+    {"name": "Mellstroy", "telegram": "https://t.me/mellstroytiktok/178", "candidates": ["mellstroy"]},
+    {"name": "Zloy", "telegram": "https://t.me/ZLOYnEdit/7", "candidates": ["zloy", "zloylive"]},
+    {"name": "Subo", "telegram": "https://t.me/subo_narezki/610", "candidates": ["subo", "subo_live"]},
+    {"name": "Эвелон", "telegram": "https://t.me/EveloneTiktok", "candidates": ["evelone", "evelone192", "evelon"]},
+    {"name": "Mokrivskyi", "telegram": "https://t.me/mokrivskiytiktok/6", "candidates": ["mokrivskyi", "mokrivsky"]},
+    {"name": "By_Owl", "telegram": "https://t.me/byowl/11738", "candidates": ["by_owl", "byowl"]},
+    {"name": "Leva2k", "telegram": "https://t.me/levatiktok/12", "candidates": ["leva2k", "leva2k_"]},
+    {"name": "Строго", "telegram": "https://t.me/strogotiktok", "candidates": ["strogo", "strogolive"]},
+    {"name": "T2X2", "telegram": "https://t.me/t2xtwitch/5421", "candidates": ["t2x2", "t2x2tv"]},
+    {"name": "Lagoda", "telegram": "https://t.me/lagoda1337/4785", "candidates": ["lagoda", "lagoda1337"]},
+    {"name": "Дрейк", "telegram": "https://t.me/drakestudio/7084", "candidates": ["drake", "drakestudio", "drake_live"]},
+    {"name": "Stint", "telegram": "https://t.me/thestint/4990", "candidates": ["stint", "thestint"]},
+    {"name": "5opka", "telegram": "https://t.me/joper5/11507", "candidates": ["5opka", "5opka_"]},
+    {"name": "Kussia", "telegram": "https://t.me/KussiaOfficial/1135", "candidates": ["kussia", "kussiaofficial"]},
+    {"name": "Мафаня", "telegram": "https://t.me/toxiclegion/4407", "candidates": ["mafanya", "mafanja", "mafanya_live"]},
+    {"name": "Rostkfacekid", "telegram": "https://t.me/uglyfacekkk/2176", "candidates": ["rostkfacekid", "rostkface"]},
+    {"name": "Meritus", "telegram": "https://t.me/mer1tus/613", "candidates": ["meritus", "mer1tus"]},
+    {"name": "Mellsher", "telegram": "https://t.me/mellsher/6584", "candidates": ["mellsher"]},
+    {"name": "Lida", "telegram": "https://t.me/mudotalida/6530", "candidates": ["lida", "mudotalida"]}
+  ]
+}

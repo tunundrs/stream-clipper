@@ -1,0 +1,20 @@
+[Unit]
+Description=Stream Clipper Telegram Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=clipper
+WorkingDirectory=/opt/stream-clipper
+EnvironmentFile=/etc/stream-clipper.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/stream-clipper/.venv/bin/python -m clipper.bot
+Restart=always
+RestartSec=10
+Nice=10
+CPUQuota=350%
+MemoryMax=6G
+
+[Install]
+WantedBy=multi-user.target

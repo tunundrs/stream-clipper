@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Stream Clipper — консоль оператора</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-name">Stream Clipper</div>
+          <div class="brand-sub">консоль оператора</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Разделы">
+        <button class="nav-item is-active" data-view="dashboard">
+          <svg viewBox="0 0 24 24"><path d="M4 13h6V4H4v9zm0 7h6v-5H4v5zm10 0h6v-9h-6v9zm0-16v5h6V4h-6z"/></svg>
+          <span>Обзор</span>
+        </button>
+        <button class="nav-item" data-view="clips">
+          <svg viewBox="0 0 24 24"><path d="M4 5h16v14H4V5zm2 2v10h12V7H6zm2 2h8v2H8V9zm0 4h5v2H8v-2z"/></svg>
+          <span>Клипы</span>
+          <span class="nav-count" id="navClipCount">0</span>
+        </button>
+        <button class="nav-item" data-view="rules">
+          <svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6V3zm2 2v14h9V8h-4V5H8zm2 7h5v2h-5v-2zm0 4h5v2h-5v-2z"/></svg>
+          <span>Правила выплат</span>
+        </button>
+        <button class="nav-item" data-view="queue">
+          <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm1 9V6h-2v8l6 4 1-2-5-3z"/></svg>
+          <span>Очередь</span>
+        </button>
+        <button class="nav-item" data-view="settings">
+          <svg viewBox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm8.4 4a8.4 8.4 0 0 0-.1-1.3l2-1.6-2-3.4-2.4 1a8 8 0 0 0-2.3-1.3L15.4 2H8.6l-.2 2.4a8 8 0 0 0-2.3 1.3l-2.4-1-2 3.4 2 1.6a8.4 8.4 0 0 0 0 2.6l-2 1.6 2 3.4 2.4-1a8 8 0 0 0 2.3 1.3l.2 2.4h6.8l.2-2.4a8 8 0 0 0 2.3-1.3l2.4 1 2-3.4-2-1.6c.06-.43.1-.86.1-1.3z"/></svg>
+          <span>Настройки</span>
+        </button>
+      </nav>
+
+      <div class="side-foot">
+        <div class="foot-line"><span class="dot ok"></span><span id="footStatus">система готова</span></div>
+        <div class="foot-small">v1.0 · локальный запуск</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-text">
+          <h1 id="viewTitle">Обзор</h1>
+          <p id="viewSub">Всё, что нужно для выпуска клипов — в одном месте</p>
+        </div>
+        <div class="top-actions">
+          <button class="btn btn-ghost" id="refreshBtn" title="Обновить данные">
+            <svg viewBox="0 0 24 24"><path d="M17.7 6.3A8 8 0 1 0 20 12h-2a6 6 0 1 1-1.8-4.2L14 10h6V4l-2.3 2.3z"/></svg>
+            <span>Обновить</span>
+          </button>
+          <button class="btn btn-primary" id="helpBtn">Как работать</button>
+        </div>
+      </header>
+
+      <div class="content">
+        <!-- Обзор -->
+        <section class="view is-active" data-panel="dashboard">
+          <div class="stats" id="statCards"></div>
+          <div class="section-head">
+            <div><h2>Последние клипы</h2><p>Свежие рендеры и то, что ждёт решения</p></div>
+            <button class="link-btn" data-go="clips">Все клипы <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="clip-grid" id="recentGrid"></div>
+          <div class="empty" id="recentEmpty" hidden>
+            <div class="empty-icon">▶</div>
+            <h3>Клипов пока нет</h3>
+            <p>Напишите боту <code>/clip &lt;ссылка&gt;</code> или <code>/batch twitch &lt;канал&gt; 3</code>.</p>
+          </div>
+        </section>
+
+        <!-- Клипы -->
+        <section class="view" data-panel="clips">
+          <div class="toolbar">
+            <label class="search">
+              <svg viewBox="0 0 24 24"><path d="M10 4a6 6 0 1 0 3.5 10.9l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg>
+              <input id="clipSearch" type="search" placeholder="Поиск по названию, стримеру или файлу" autocomplete="off">
+            </label>
+            <div class="chips" id="statusChips">
+              <button class="chip is-active" data-status="all">Все</button>
+              <button class="chip" data-status="pending">На проверке</button>
+              <button class="chip" data-status="rendered">Готовы</button>
+              <button class="chip" data-status="approved">Одобрены</button>
+              <button class="chip" data-status="rejected">Отклонены</button>
+            </div>
+          </div>
+          <div class="clip-grid" id="clipGrid"></div>
+          <div class="empty" id="clipsEmpty" hidden>
+            <div class="empty-icon">⌕</div>
+            <h3>Ничего не найдено</h3>
+            <p>Попробуйте другой запрос или сбросьте фильтр.</p>
+          </div>
+        </section>
+
+        <!-- Правила -->
+        <section class="view" data-panel="rules">
+          <div class="toolbar">
+            <label class="search">
+              <svg viewBox="0 0 24 24"><path d="M10 4a6 6 0 1 0 3.5 10.9l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg>
+              <input id="rulesSearch" type="search" placeholder="Стример, платформа или тег" autocomplete="off">
+            </label>
+            <div class="toolbar-hint">Нажмите на строку, чтобы открыть детали и скопировать описание</div>
+          </div>
+          <div class="table-wrap">
+            <table class="rules-table">
+              <thead><tr>
+                <th>Стример</th><th>Статус</th><th>Выплаты</th><th>Описание</th><th>Сдача</th>
+              </tr></thead>
+              <tbody id="rulesBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Очередь -->
+        <section class="view" data-panel="queue">
+          <div class="info-card">
+            <div class="info-icon">⚙</div>
+            <div>
+              <h3>Один поток обработки</h3>
+              <p>Бот обрабатывает задания по очереди: скачивание → транскрипция → рендер → отправка на аппрув. Это бережёт CPU облачного сервера.</p>
+            </div>
+          </div>
+          <div class="section-head"><div><h2>Активные и свежие задачи</h2><p>Отсортировано по времени создания</p></div></div>
+          <div class="queue-list" id="queueList"></div>
+        </section>
+
+        <!-- Настройки -->
+        <section class="view" data-panel="settings">
+          <div class="settings-grid" id="settingsGrid"></div>
+          <div class="section-head"><div><h2>Быстрый запуск</h2><p>Команда для локального запуска или systemd</p></div></div>
+          <div class="code-card">
+            <pre id="launchCmd">python -m clipper.bot</pre>
+            <button class="btn btn-ghost" id="copyCmd">Скопировать</button>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-label="Детали">
+      <button class="modal-close" data-close aria-label="Закрыть">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,674 @@
+{
+  "plan": [
+    {
+      "id": "2026-11-30-1",
+      "date": "2026-11-30",
+      "slot": 1,
+      "streamer": "Mellstroy",
+      "source": "kick/mellstroy",
+      "platform": "tiktok",
+      "caption": "twitch: MELLSTROY",
+      "tags": [],
+      "threshold_views": 100000,
+      "target_payout": "20$",
+      "submit": "@moderatortik",
+      "status": "planned"
+    },
+    {
+      "id": "2026-11-30-2",
+      "date": "2026-11-30",
+      "slot": 2,
+      "streamer": "Zloy",
+      "source": "twitch/ZLOYn",
+      "platform": "youtube_shorts",
+      "caption": "twitch: ZLOYn",
+      "tags": [],
+      "threshold_views": 100000,
+      "target_payout": "25$",
+      "submit": "@ZLOYSupport2",
+      "status": "planned"
+    },
+    {
+      "id": "2026-11-30-3",
+      "date": "2026-11-30",
+      "slot": 3,
+      "streamer": "Subo",
+      "source": "kick/subo8686",
+      "platform": "instagram_reels",
+      "caption": "kick.com/subo8686 #субонарезки",
+      "tags": [
+        "#субонарезки"
+      ],
+      "threshold_views": 100000,
+      "target_payout": "4000₽",
+      "submit": "@narezki_subo",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-01-1",
+      "date": "2026-12-01",
+      "slot": 1,
+      "streamer": "Эвелон",
+      "source": "twitch/evelone2004",
+      "platform": "youtube_shorts",
+      "caption": "twitch: evelone2004 #evelone",
+      "tags": [
+        "#evelone"
+      ],
+      "threshold_views": 100000,
+      "target_payout": "15$",
+      "submit": "https://forms.gle/T4fgMUmD8KmwNDdWA",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-01-2",
+      "date": "2026-12-01",
+      "slot": 2,
+      "streamer": "Mokrivskyi",
+      "source": "twitch/mokrivskyi",
+      "platform": "instagram_reels",
+      "caption": "twitch: mokrivskyi #mokrivskyi",
+      "tags": [
+        "#mokrivskyi"
+      ],
+      "threshold_views": 100000,
+      "target_payout": "30$",
+      "submit": "",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-01-3",
+      "date": "2026-12-01",
+      "slot": 3,
+      "streamer": "By_Owl",
+      "source": "twitch/by_Owl",
+      "platform": "tiktok",
+      "caption": "twitch: by_Owl #by_owl",
+      "tags": [
+        "#by_owl"
+      ],
+      "threshold_views": 100000,
+      "target_payout": "15$",
+      "submit": "https://forms.gle/e5APxvW5V6yoRFAJ9",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-02-1",
+      "date": "2026-12-02",
+      "slot": 1,
+      "streamer": "Leva2k",
+      "source": "twitch/leva2k",
+      "platform": "instagram_reels",
+      "caption": "twitch: leva2k #leva2k",
+      "tags": [
+        "#leva2k"
+      ],
+      "threshold_views": 100000,
+      "target_payout": "30$",
+      "submit": "https://forms.gle/SgKyaoek5DDVGRd39",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-02-2",
+      "date": "2026-12-02",
+      "slot": 2,
+      "streamer": "Строго",
+      "source": "twitch/StRoGo",
+      "platform": "tiktok",
+      "caption": "twitch:StRoGo #GTA6 #марафон #StRoGo",
+      "tags": [
+        "#GTA6",
+        "#марафон",
+        "#StRoGo"
+      ],
+      "threshold_views": 0,
+      "target_payout": "100000₽",
+      "submit": "https://docs.google.com/forms/d/e/1FAIpQLSfpv_eHbbgRvb7HZQf1gLA-iarnaan6tRZAcEqvEV2TDGhQcw/viewform",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-02-3",
+      "date": "2026-12-02",
+      "slot": 3,
+      "streamer": "T2X2",
+      "source": "twitch/t2x2",
+      "platform": "youtube_shorts",
+      "caption": "twitch: t2x2 #t2x2",
+      "tags": [
+        "#t2x2"
+      ],
+      "threshold_views": 200000,
+      "target_payout": "1500₽",
+      "submit": "",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-03-1",
+      "date": "2026-12-03",
+      "slot": 1,
+      "streamer": "Lagoda",
+      "source": "twitch/lagoda1337",
+      "platform": "tiktok",
+      "caption": "twitch / kick: lagoda1337 #lagoda1337",
+      "tags": [
+        "#lagoda1337"
+      ],
+      "threshold_views": 100000,
+      "target_payout": "700₽",
+      "submit": "@lagoda_Feedback_bot",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-03-2",
+      "date": "2026-12-03",
+      "slot": 2,
+      "streamer": "Дрейк",
+      "source": "kick/drakeoffc",
+      "platform": "youtube_shorts",
+      "caption": "twitch: drakeoffc #дрейк #drakeoffc",
+      "tags": [
+        "#дрейк",
+        "#drakeoffc"
+      ],
+      "threshold_views": 50000,
+      "target_payout": "300₽",
+      "submit": "@alenaa / @SORRELLEZ / @mamkajpeg",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-03-3",
+      "date": "2026-12-03",
+      "slot": 3,
+      "streamer": "Stint",
+      "source": "twitch/stintik",
+      "platform": "instagram_reels",
+      "caption": "twitch: stintik #стинт",
+      "tags": [
+        "#стинт"
+      ],
+      "threshold_views": 200000,
+      "target_payout": "700₽",
+      "submit": "@afsttv / @NeketOndi",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-04-1",
+      "date": "2026-12-04",
+      "slot": 1,
+      "streamer": "5opka",
+      "source": "twitch/5opka",
+      "platform": "youtube_shorts",
+      "caption": "twitch: 5opka #5opka",
+      "tags": [
+        "#5opka"
+      ],
+      "threshold_views": 200000,
+      "target_payout": "10$",
+      "submit": "@joper_money_bot",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-04-2",
+      "date": "2026-12-04",
+      "slot": 2,
+      "streamer": "Kussia",
+      "source": "twitch/kussia88",
+      "platform": "instagram_reels",
+      "caption": "twitch: kussia88 #Kussia88",
+      "tags": [
+        "#Kussia88",
+        "#Kussia",
+        "#Каша88",
+        "#Каша"
+      ],
+      "threshold_views": 300000,
+      "target_payout": "888₽",
+      "submit": "@kussiatiktok_bot",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-04-3",
+      "date": "2026-12-04",
+      "slot": 3,
+      "streamer": "Rostkfacekid",
+      "source": "twitch/rostikfacekid",
+      "platform": "tiktok",
+      "caption": "twitch: rostikfacekid",
+      "tags": [],
+      "threshold_views": 100000,
+      "target_payout": "1000₽",
+      "submit": "vk.com/ayoungpsycho",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-05-1",
+      "date": "2026-12-05",
+      "slot": 1,
+      "streamer": "Meritus",
+      "source": "twitch/zakharww",
+      "platform": "instagram_reels",
+      "caption": "twitch: zakharww",
+      "tags": [],
+      "threshold_views": 50000,
+      "target_payout": "10$",
+      "submit": "https://forms.gle/jiUT7jnMN4Gw6RC88",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-05-2",
+      "date": "2026-12-05",
+      "slot": 2,
+      "streamer": "Mellsher",
+      "source": "twitch/mellsher",
+      "platform": "tiktok",
+      "caption": "twitch: MellSher #MellSher #меллшер #мелсхер",
+      "tags": [
+        "#MellSher",
+        "#меллшер",
+        "#мелсхер"
+      ],
+      "threshold_views": 200000,
+      "target_payout": "700₽",
+      "submit": "@mellsher_money_bot",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-05-3",
+      "date": "2026-12-05",
+      "slot": 3,
+      "streamer": "Lida",
+      "source": "twitch/lida_stream",
+      "platform": "youtube_shorts",
+      "caption": "twitch: lida_stream #lida #lida_stream",
+      "tags": [
+        "#lida",
+        "#lida_stream"
+      ],
+      "threshold_views": 100000,
+      "target_payout": "700₽",
+      "submit": "@Lida_money_bot",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-06-1",
+      "date": "2026-12-06",
+      "slot": 1,
+      "streamer": "Mellstroy",
+      "source": "kick/mellstroy",
+      "platform": "tiktok",
+      "caption": "twitch: MELLSTROY",
+      "tags": [],
+      "threshold_views": 100000,
+      "target_payout": "20$",
+      "submit": "@moderatortik",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-06-2",
+      "date": "2026-12-06",
+      "slot": 2,
+      "streamer": "Zloy",
+      "source": "twitch/ZLOYn",
+      "platform": "youtube_shorts",
+      "caption": "twitch: ZLOYn",
+      "tags": [],
+      "threshold_views": 100000,
+      "target_payout": "25$",
+      "submit": "@ZLOYSupport2",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-06-3",
+      "date": "2026-12-06",
+      "slot": 3,
+      "streamer": "Subo",
+      "source": "kick/subo8686",
+      "platform": "instagram_reels",
+      "caption": "kick.com/subo8686 #субонарезки",
+      "tags": [
+        "#субонарезки"
+      ],
+      "threshold_views": 100000,
+      "target_payout": "4000₽",
+      "submit": "@narezki_subo",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-07-1",
+      "date": "2026-12-07",
+      "slot": 1,
+      "streamer": "Эвелон",
+      "source": "twitch/evelone2004",
+      "platform": "youtube_shorts",
+      "caption": "twitch: evelone2004 #evelone",
+      "tags": [
+        "#evelone"
+      ],
+      "threshold_views": 100000,
+      "target_payout": "15$",
+      "submit": "https://forms.gle/T4fgMUmD8KmwNDdWA",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-07-2",
+      "date": "2026-12-07",
+      "slot": 2,
+      "streamer": "Mokrivskyi",
+      "source": "twitch/mokrivskyi",
+      "platform": "instagram_reels",
+      "caption": "twitch: mokrivskyi #mokrivskyi",
+      "tags": [
+        "#mokrivskyi"
+      ],
+      "threshold_views": 100000,
+      "target_payout": "30$",
+      "submit": "",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-07-3",
+      "date": "2026-12-07",
+      "slot": 3,
+      "streamer": "By_Owl",
+      "source": "twitch/by_Owl",
+      "platform": "tiktok",
+      "caption": "twitch: by_Owl #by_owl",
+      "tags": [
+        "#by_owl"
+      ],
+      "threshold_views": 100000,
+      "target_payout": "15$",
+      "submit": "https://forms.gle/e5APxvW5V6yoRFAJ9",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-08-1",
+      "date": "2026-12-08",
+      "slot": 1,
+      "streamer": "Leva2k",
+      "source": "twitch/leva2k",
+      "platform": "instagram_reels",
+      "caption": "twitch: leva2k #leva2k",
+      "tags": [
+        "#leva2k"
+      ],
+      "threshold_views": 100000,
+      "target_payout": "30$",
+      "submit": "https://forms.gle/SgKyaoek5DDVGRd39",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-08-2",
+      "date": "2026-12-08",
+      "slot": 2,
+      "streamer": "Строго",
+      "source": "twitch/StRoGo",
+      "platform": "tiktok",
+      "caption": "twitch:StRoGo #GTA6 #марафон #StRoGo",
+      "tags": [
+        "#GTA6",
+        "#марафон",
+        "#StRoGo"
+      ],
+      "threshold_views": 0,
+      "target_payout": "100000₽",
+      "submit": "https://docs.google.com/forms/d/e/1FAIpQLSfpv_eHbbgRvb7HZQf1gLA-iarnaan6tRZAcEqvEV2TDGhQcw/viewform",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-08-3",
+      "date": "2026-12-08",
+      "slot": 3,
+      "streamer": "T2X2",
+      "source": "twitch/t2x2",
+      "platform": "youtube_shorts",
+      "caption": "twitch: t2x2 #t2x2",
+      "tags": [
+        "#t2x2"
+      ],
+      "threshold_views": 200000,
+      "target_payout": "1500₽",
+      "submit": "",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-09-1",
+      "date": "2026-12-09",
+      "slot": 1,
+      "streamer": "Lagoda",
+      "source": "twitch/lagoda1337",
+      "platform": "tiktok",
+      "caption": "twitch / kick: lagoda1337 #lagoda1337",
+      "tags": [
+        "#lagoda1337"
+      ],
+      "threshold_views": 100000,
+      "target_payout": "700₽",
+      "submit": "@lagoda_Feedback_bot",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-09-2",
+      "date": "2026-12-09",
+      "slot": 2,
+      "streamer": "Дрейк",
+      "source": "kick/drakeoffc",
+      "platform": "youtube_shorts",
+      "caption": "twitch: drakeoffc #дрейк #drakeoffc",
+      "tags": [
+        "#дрейк",
+        "#drakeoffc"
+      ],
+      "threshold_views": 50000,
+      "target_payout": "300₽",
+      "submit": "@alenaa / @SORRELLEZ / @mamkajpeg",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-09-3",
+      "date": "2026-12-09",
+      "slot": 3,
+      "streamer": "Stint",
+      "source": "twitch/stintik",
+      "platform": "instagram_reels",
+      "caption": "twitch: stintik #стинт",
+      "tags": [
+        "#стинт"
+      ],
+      "threshold_views": 200000,
+      "target_payout": "700₽",
+      "submit": "@afsttv / @NeketOndi",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-10-1",
+      "date": "2026-12-10",
+      "slot": 1,
+      "streamer": "5opka",
+      "source": "twitch/5opka",
+      "platform": "youtube_shorts",
+      "caption": "twitch: 5opka #5opka",
+      "tags": [
+        "#5opka"
+      ],
+      "threshold_views": 200000,
+      "target_payout": "10$",
+      "submit": "@joper_money_bot",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-10-2",
+      "date": "2026-12-10",
+      "slot": 2,
+      "streamer": "Kussia",
+      "source": "twitch/kussia88",
+      "platform": "instagram_reels",
+      "caption": "twitch: kussia88 #Kussia88",
+      "tags": [
+        "#Kussia88",
+        "#Kussia",
+        "#Каша88",
+        "#Каша"
+      ],
+      "threshold_views": 300000,
+      "target_payout": "888₽",
+      "submit": "@kussiatiktok_bot",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-10-3",
+      "date": "2026-12-10",
+      "slot": 3,
+      "streamer": "Rostkfacekid",
+      "source": "twitch/rostikfacekid",
+      "platform": "tiktok",
+      "caption": "twitch: rostikfacekid",
+      "tags": [],
+      "threshold_views": 100000,
+      "target_payout": "1000₽",
+      "submit": "vk.com/ayoungpsycho",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-11-1",
+      "date": "2026-12-11",
+      "slot": 1,
+      "streamer": "Meritus",
+      "source": "twitch/zakharww",
+      "platform": "instagram_reels",
+      "caption": "twitch: zakharww",
+      "tags": [],
+      "threshold_views": 50000,
+      "target_payout": "10$",
+      "submit": "https://forms.gle/jiUT7jnMN4Gw6RC88",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-11-2",
+      "date": "2026-12-11",
+      "slot": 2,
+      "streamer": "Mellsher",
+      "source": "twitch/mellsher",
+      "platform": "tiktok",
+      "caption": "twitch: MellSher #MellSher #меллшер #мелсхер",
+      "tags": [
+        "#MellSher",
+        "#меллшер",
+        "#мелсхер"
+      ],
+      "threshold_views": 200000,
+      "target_payout": "700₽",
+      "submit": "@mellsher_money_bot",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-11-3",
+      "date": "2026-12-11",
+      "slot": 3,
+      "streamer": "Lida",
+      "source": "twitch/lida_stream",
+      "platform": "youtube_shorts",
+      "caption": "twitch: lida_stream #lida #lida_stream",
+      "tags": [
+        "#lida",
+        "#lida_stream"
+      ],
+      "threshold_views": 100000,
+      "target_payout": "700₽",
+      "submit": "@Lida_money_bot",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-12-1",
+      "date": "2026-12-12",
+      "slot": 1,
+      "streamer": "Mellstroy",
+      "source": "kick/mellstroy",
+      "platform": "tiktok",
+      "caption": "twitch: MELLSTROY",
+      "tags": [],
+      "threshold_views": 100000,
+      "target_payout": "20$",
+      "submit": "@moderatortik",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-12-2",
+      "date": "2026-12-12",
+      "slot": 2,
+      "streamer": "Zloy",
+      "source": "twitch/ZLOYn",
+      "platform": "youtube_shorts",
+      "caption": "twitch: ZLOYn",
+      "tags": [],
+      "threshold_views": 100000,
+      "target_payout": "25$",
+      "submit": "@ZLOYSupport2",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-12-3",
+      "date": "2026-12-12",
+      "slot": 3,
+      "streamer": "Subo",
+      "source": "kick/subo8686",
+      "platform": "instagram_reels",
+      "caption": "kick.com/subo8686 #субонарезки",
+      "tags": [
+        "#субонарезки"
+      ],
+      "threshold_views": 100000,
+      "target_payout": "4000₽",
+      "submit": "@narezki_subo",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-13-1",
+      "date": "2026-12-13",
+      "slot": 1,
+      "streamer": "Эвелон",
+      "source": "twitch/evelone2004",
+      "platform": "youtube_shorts",
+      "caption": "twitch: evelone2004 #evelone",
+      "tags": [
+        "#evelone"
+      ],
+      "threshold_views": 100000,
+      "target_payout": "15$",
+      "submit": "https://forms.gle/T4fgMUmD8KmwNDdWA",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-13-2",
+      "date": "2026-12-13",
+      "slot": 2,
+      "streamer": "Mokrivskyi",
+      "source": "twitch/mokrivskyi",
+      "platform": "instagram_reels",
+      "caption": "twitch: mokrivskyi #mokrivskyi",
+      "tags": [
+        "#mokrivskyi"
+      ],
+      "threshold_views": 100000,
+      "target_payout": "30$",
+      "submit": "",
+      "status": "planned"
+    },
+    {
+      "id": "2026-12-13-3",
+      "date": "2026-12-13",
+      "slot": 3,
+      "streamer": "By_Owl",
+      "source": "twitch/by_Owl",
+      "platform": "tiktok",
+      "caption": "twitch: by_Owl #by_owl",
+      "tags": [
+        "#by_owl"
+      ],
+      "threshold_views": 100000,
+      "target_payout": "15$",
+      "submit": "https://forms.gle/e5APxvW5V6yoRFAJ9",
+      "status": "planned"
+    }
+  ]
+}

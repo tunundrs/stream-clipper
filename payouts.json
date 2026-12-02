@@ -1,0 +1,335 @@
+{
+  "updated": "2026-11-30",
+  "note": "Условия вытащены из постов Telegram и из файлов, присланных пользователем. currency: RUB/USD; views — порог просмотров. source_file — исходный текст на рабочем столе.",
+  "streamers": [
+    {
+      "name": "Mellstroy",
+      "login": "mellstroy",
+      "platform": "kick",
+      "status": "active",
+      "source": "https://t.me/mellstroytiktok/178",
+      "source_file": "mellstroy.txt",
+      "tiers": [
+        {"views": 100000, "amount": 20, "currency": "USD"},
+        {"views": 400000, "amount": 80, "currency": "USD"},
+        {"views": 500000, "amount": 100, "currency": "USD"},
+        {"views": 900000, "amount": 180, "currency": "USD"},
+        {"views": 1000000, "amount": 200, "currency": "USD"}
+      ],
+      "tags": [],
+      "caption": "twitch: MELLSTROY",
+      "submit": "@moderatortik",
+      "notes": "Прайс с 21.10.2023, подсчёт кратен 100к. Выплаты USDT TRC20. Разрешены СНГ/Европа/Америка; доля запрещённых гео ≤20%. Mellstroy — главный персонаж, без сторонней рекламы. Можно скачивать и перезаливать чужие нарезки. 1 ролик = 1 выплата. По вопросам @moderatortik2, споры @mellstroysup. Сейчас идёт отдельный конкурс GTA 6: #GTA6MELL, приём до 10.12.2026."
+    },
+    {
+      "name": "Zloy",
+      "login": "ZLOYn",
+      "platform": "twitch",
+      "status": "active",
+      "source": "https://t.me/ZLOYnEdit/7",
+      "source_file": "ZLOY.txt",
+      "tiers": [
+        {"views": 100000, "amount": 25, "currency": "USD"},
+        {"views": 500000, "amount": 115, "currency": "USD"},
+        {"views": 1000000, "amount": 225, "currency": "USD"}
+      ],
+      "tags": [],
+      "caption": "twitch: ZLOYn",
+      "submit": "@ZLOYSupport2",
+      "notes": "Тариф с 03.10.2026; для мем-видео 7.5/20/45 USD. Нарезки не старше 14 дней (с 28.12). USDT TRC20, только аудитория СНГ, Злой главный персонаж. Запрещены каналы, заточенные под других стримеров, и реклама других проектов. Вопросы @lolbi4 @cherrziy @FYX1Kk, споры @ZLOYSupport1. Отдельный повышенный прайс на ролики с Грузии: 28/125/250 USD."
+    },
+    {
+      "name": "Subo",
+      "login": "subo8686",
+      "platform": "kick",
+      "status": "active",
+      "source": "https://t.me/subo_narezki/610",
+      "source_file": "Subo.txt",
+      "tiers": [
+        {"views": 100000, "amount": 4000, "currency": "RUB"},
+        {"views": 500000, "amount": 12000, "currency": "RUB"},
+        {"views": 1000000, "amount": 25000, "currency": "RUB"}
+      ],
+      "tags": ["#субонарезки"],
+      "caption": "kick.com/subo8686 #субонарезки",
+      "submit": "@narezki_subo",
+      "notes": "Только нарезки с KICK (kick.com/subo8686), не со стримов — не оплачиваются. Выплата USDT TRC20. На видео контрастная надпись со ссылкой на KICK (желательно по центру). Ролики с 24.07.2026 и не старше 7 дней, аудитория СНГ. Разрешены перезаливы и дуэты, если SUBO главный. Запрещены deepfake, чужие фрагменты, sided реклама, Cheelee/Nutson/Likee. Спам в комментах −20% выплаты. Один аккаунт на сдачу. Модератор никогда не пишет первым."
+    },
+    {
+      "name": "Эвелон",
+      "login": "evelone2004",
+      "platform": "twitch",
+      "status": "active",
+      "source": "https://t.me/EveloneTiktok",
+      "source_file": "Evelone.txt",
+      "tiers": [
+        {"views": 100000, "amount": 15, "currency": "USD"},
+        {"views": 250000, "amount": 25, "currency": "USD"},
+        {"views": 500000, "amount": 50, "currency": "USD"},
+        {"views": 1000000, "amount": 100, "currency": "USD"}
+      ],
+      "tags": ["#evelone"],
+      "caption": "twitch: evelone2004 #evelone",
+      "submit": "https://forms.gle/T4fgMUmD8KmwNDdWA",
+      "notes": "TikTok и Shorts; ролику ≤14 дней (принимаются с 10.07). Эвелон — главное лицо. Выплаты каждые 14 дней, максимум 2 аккаунта. Замазывать рекламу, без накруток и чужих перезаливов. Нежелательный контент (политика, конфликты, негатив) отклоняется. Акция x2 18–25.11.2026 давала 30/50/100/200 USD. Вопросы @EnNIwayyy."
+    },
+    {
+      "name": "Mokrivskyi",
+      "login": "mokrivskyi",
+      "platform": "twitch",
+      "status": "active",
+      "source": "https://t.me/mokrivskiytiktok/6",
+      "source_file": "mokrivskyi.txt",
+      "tiers": [
+        {"views": 100000, "amount": 30, "currency": "USD"},
+        {"views": 250000, "amount": 50, "currency": "USD"},
+        {"views": 500000, "amount": 100, "currency": "USD"},
+        {"views": 1000000, "amount": 200, "currency": "USD"}
+      ],
+      "tags": ["#mokrivskyi"],
+      "caption": "twitch: mokrivskyi #mokrivskyi",
+      "submit": "",
+      "notes": "Только TikTok; ролику ≤7 дней (принимаются с 07.09.2025), стримы с 07.09.2025. Мокривский — главное лицо. Просмотры фиксируются в день подачи. Выплаты каждые 14 дней, 1 ролик = 1 выплата. Замазывать рекламу. Акция x2 давала 40/60/120/240 USD."
+    },
+    {
+      "name": "By_Owl",
+      "login": "by_Owl",
+      "platform": "twitch",
+      "status": "active",
+      "source": "https://t.me/byowl/11738",
+      "source_file": "by_owl.txt",
+      "tiers": [
+        {"views": 100000, "amount": 15, "currency": "USD"},
+        {"views": 500000, "amount": 50, "currency": "USD"},
+        {"views": 1000000, "amount": 100, "currency": "USD"}
+      ],
+      "tags": ["#by_owl"],
+      "caption": "twitch: by_Owl #by_owl",
+      "submit": "https://forms.gle/e5APxvW5V6yoRFAJ9",
+      "notes": "TikTok/Shorts/Reels; Юля — главное лицо; видео не старше 7 дней с 08.07.2025. Просмотры не суммируются, 1 видео = 1 выплата, выплаты каждые 2 недели. Запрещены накрутки, перезаливы, негатив, вебка поверх чужого контента и АФК-просмотры фильмов; рекламу заблюрить. Вопросы @aptuctisreal @whxducky, верификация @derzkiu."
+    },
+    {
+      "name": "Leva2k",
+      "login": "leva2k",
+      "platform": "twitch",
+      "status": "active",
+      "source": "https://t.me/levatiktok/12",
+      "source_file": "Leva2k.txt",
+      "tiers": [
+        {"views": 100000, "amount": 30, "currency": "USD"},
+        {"views": 250000, "amount": 50, "currency": "USD"},
+        {"views": 500000, "amount": 100, "currency": "USD"},
+        {"views": 1000000, "amount": 200, "currency": "USD"}
+      ],
+      "tags": ["#leva2k"],
+      "caption": "twitch: leva2k #leva2k",
+      "submit": "https://forms.gle/SgKyaoek5DDVGRd39",
+      "notes": "TikTok/Shorts/Reels; видео только с 02.04.2026. Лева2к — главное лицо. Просмотры не суммируются, 1 ролик = 1 выплата, выплаты еженедельно. База до 27.05.2026: 15/25/50/100 USD. Запрещены накрутки, перезаливы, провокационные и конфликтные вырезки. Вопросы @etoalexter."
+    },
+    {
+      "name": "Строго",
+      "login": "StRoGo",
+      "platform": "twitch",
+      "status": "active",
+      "source": "https://t.me/strogotiktok/53",
+      "source_file": "Strogo.txt",
+      "tiers": [
+        {"views": 0, "amount": 100000, "currency": "RUB", "place": 1},
+        {"views": 0, "amount": 50000, "currency": "RUB", "place": 2},
+        {"views": 0, "amount": 50000, "currency": "RUB", "place": 3},
+        {"views": 0, "amount": 25000, "currency": "RUB", "place": 4},
+        {"views": 0, "amount": 25000, "currency": "RUB", "place": 5}
+      ],
+      "tags": ["#GTA6", "#марафон", "#StRoGo"],
+      "caption": "twitch:StRoGo #GTA6 #марафон #StRoGo",
+      "submit": "https://docs.google.com/forms/d/e/1FAIpQLSfpv_eHbbgRvb7HZQf1gLA-iarnaan6tRZAcEqvEV2TDGhQcw/viewform",
+      "notes": "Конкурс по просмотрам в марафоне GTA 6. Обязателен таймер стрима в кадре. Ссылка на Twitch первой строкой описания. Стороннюю рекламу добавлять можно. Форму заполнить при 250к+ просмотров. Модераторы только @MARKL1NCK и @mal1as."
+    },
+    {
+      "name": "T2X2",
+      "login": "t2x2",
+      "platform": "twitch",
+      "status": "active",
+      "source": "https://t.me/t2xtwitch/5421",
+      "source_file": "T2x2.txt",
+      "tiers": [
+        {"views": 200000, "amount": 1500, "currency": "RUB", "platform": "tiktok"},
+        {"views": 1000000, "amount": 7000, "currency": "RUB", "platform": "tiktok"},
+        {"views": 100000, "amount": 1000, "currency": "RUB", "platform": "shorts_reels"},
+        {"views": 100000, "amount": 1000, "currency": "RUB", "platform": "other"}
+      ],
+      "tags": ["#t2x2"],
+      "caption": "twitch: t2x2 #t2x2",
+      "submit": "",
+      "notes": "Выплаты только на USDT TRC20 (мин 100$) или USDT TON (мин 10$). Разница между датой стрима и публикации ≤30 дней, видео с 29.12.2023. Время набора просмотров не ограничено. 1 видео = 1 вознаграждение. Без сторонней рекламы; engaging content (Subway Surfers и т.п.) — не более 50%; полностью ИИ-видео не оплачиваются. Нужны ссылка на видео, пруф владения и реквизиты; украинские счета недоступны."
+    },
+    {
+      "name": "Lagoda",
+      "login": "lagoda1337",
+      "platform": "twitch",
+      "status": "active",
+      "source": "https://t.me/lagoda1337/4785",
+      "source_file": "Lagoda.txt",
+      "tiers": [
+        {"views": 100000, "amount": 700, "currency": "RUB"},
+        {"views": 200000, "amount": 1000, "currency": "RUB"},
+        {"views": 1000000, "amount": 4000, "currency": "RUB"}
+      ],
+      "tags": ["#lagoda1337"],
+      "caption": "twitch / kick: lagoda1337 #lagoda1337",
+      "submit": "@lagoda_Feedback_bot",
+      "notes": "Контент с его участием с lagoda1337 или lagoda. Обязательна читаемая водерка @LAGODA1337 на видео; упоминание 'twitch / kick: lagoda1337' в описании и комментах. Статистика считается только 1 месяц после залива. Реакции других стримеров и материалы не с его каналов не считаются. Без сторонней рекламы."
+    },
+    {
+      "name": "Дрейк",
+      "login": "drakeoffc",
+      "platform": "kick",
+      "status": "active",
+      "source": "https://t.me/drakestudio/7084",
+      "source_file": "Drake.txt",
+      "tiers": [
+        {"views": 50000, "amount": 300, "currency": "RUB"},
+        {"views": 100000, "amount": 650, "currency": "RUB"},
+        {"views": 200000, "amount": 1000, "currency": "RUB"},
+        {"views": 500000, "amount": 2000, "currency": "RUB"},
+        {"views": 1000000, "amount": 5000, "currency": "RUB"}
+      ],
+      "tags": ["#дрейк", "#drakeoffc"],
+      "caption": "twitch: drakeoffc #дрейк #drakeoffc",
+      "submit": "@alenaa / @SORRELLEZ / @mamkajpeg",
+      "notes": "Прайс с 21.12.2025. Моменты со стрима Дрейка — 100% выплаты, с других каналов — 70%, эдиты/мемы/нейронки — 50%, второстепенные видео не оплачиваются. 1 видео = 1 выплата, видео с датой выкладки с 21.12.2025. Нужны видео-пруф владения, статистика и карта/Donation Alerts. Ответ модерации до 48 ч. Без накруток."
+    },
+    {
+      "name": "Stint",
+      "login": "stintik",
+      "platform": "twitch",
+      "status": "active",
+      "source": "https://t.me/thestint/4990",
+      "source_file": "Stint.txt",
+      "tiers": [
+        {"views": 200000, "amount": 700, "currency": "RUB"},
+        {"views": 1000000, "amount": 3500, "currency": "RUB"}
+      ],
+      "tags": ["#стинт"],
+      "caption": "twitch: stintik #стинт",
+      "submit": "@afsttv / @NeketOndi",
+      "notes": "Тикток должен быть связан со Стинтом; в описании #стинт, ник stintik в закреплённом комментарии. Просмотры учитываются за неделю. Только видео с сегодняшнего дня, старые не кидать. Нужны пруфы, что видео ваше."
+    },
+    {
+      "name": "5opka",
+      "login": "5opka",
+      "platform": "twitch",
+      "status": "active",
+      "source": "https://t.me/joper5/11507",
+      "source_file": "5opka.txt",
+      "tiers": [
+        {"views": 200000, "amount": 10, "currency": "USD"},
+        {"views": 1000000, "amount": 42, "currency": "USD"}
+      ],
+      "tags": ["#5opka"],
+      "caption": "twitch: 5opka #5opka",
+      "submit": "@joper_money_bot",
+      "notes": "Видео с 01.04.2026; упоминание твича в кадре или начале описания и #5opka. 1 ролик = 1 выплата. Реквизиты — только USDT TRC20, на карту больше не отправляют. Без сторонней рекламы; engaging content — не более 50%. Ответ до недели."
+    },
+    {
+      "name": "Kussia",
+      "login": "kussia88",
+      "platform": "twitch",
+      "status": "active",
+      "source": "https://t.me/KussiaOfficial/1135",
+      "source_file": "Kussia.txt",
+      "tiers": [
+        {"views": 300000, "amount": 888, "currency": "RUB"},
+        {"views": 500000, "amount": 1888, "currency": "RUB"},
+        {"views": 1000000, "amount": 4444, "currency": "RUB"}
+      ],
+      "tags": ["#Kussia88", "#Kussia", "#Каша88", "#Каша"],
+      "caption": "twitch: kussia88 #Kussia88",
+      "submit": "@kussiatiktok_bot",
+      "notes": "Видео с 17.03.2025; Каша — главный персонаж. Выплаты раз в 3–7 дней. Из РФ — карта, извне — USDT TRC20. Запись экрана без монтажа, полная статистика. Запрещены ссылки на другие каналы с оплатой, сторонняя реклама, скрытие статистики и покупка аккаунтов. Просмотры не округляются."
+    },
+    {
+      "name": "Мафаня",
+      "login": "mafanyaking",
+      "platform": "twitch",
+      "status": "inactive",
+      "source": "https://t.me/toxiclegion/4407",
+      "source_file": "",
+      "tiers": [
+        {"views": 200000, "amount": 1000, "currency": "RUB"},
+        {"views": 1000000, "amount": 4000, "currency": "RUB"}
+      ],
+      "tags": ["#Mafanya", "#Мафаня"],
+      "caption": "twitch: mafanyaking #Mafanya",
+      "submit": "@HypeKempel",
+      "notes": "В посте прямо сказано: КОНКУРС НЕ ДЕЙСТВУЕТ. Не тратить ресурсы, пока не подтвердят обратно."
+    },
+    {
+      "name": "Rostkfacekid",
+      "login": "rostikfacekid",
+      "platform": "twitch",
+      "status": "active",
+      "source": "https://t.me/uglyfacekkk/2176",
+      "source_file": "uglyfacekid.txt",
+      "tiers": [
+        {"views": 100000, "amount": 1000, "currency": "RUB"},
+        {"views": 500000, "amount": 2000, "currency": "RUB"},
+        {"views": 1000000, "amount": 5000, "currency": "RUB"}
+      ],
+      "tags": [],
+      "caption": "twitch: rostikfacekid",
+      "submit": "vk.com/ayoungpsycho",
+      "notes": "Конкурс возобновлён. Тиктоки/клипы/эдиты только с его стримов. Главное условие — твич в названии видео или на экране. По выплатам писать в VK."
+    },
+    {
+      "name": "Meritus",
+      "login": "zakharww",
+      "platform": "twitch",
+      "status": "active",
+      "source": "https://t.me/mer1tus/613",
+      "source_file": "Meritus.txt",
+      "tiers": [
+        {"views": 50000, "amount": 10, "currency": "USD"},
+        {"views": 500000, "amount": 50, "currency": "USD"}
+      ],
+      "tags": [],
+      "caption": "twitch: zakharww",
+      "submit": "https://forms.gle/jiUT7jnMN4Gw6RC88",
+      "notes": "Захар (Zakhar) должен быть главным лицом; видео не старше 10 дней, только нарезки со стримов, можно придуманные мемы/рофлы. Просмотры не суммируются, 1 ролик = 1 выплата, выплаты каждые 7 дней. Замазать всю рекламу-баннеры. Вопросы @z3xz3x."
+    },
+    {
+      "name": "Mellsher",
+      "login": "mellsher",
+      "platform": "twitch",
+      "status": "active",
+      "source": "https://t.me/mellsher/6584",
+      "source_file": "Mellsher.txt",
+      "tiers": [
+        {"views": 200000, "amount": 700, "currency": "RUB"},
+        {"views": 1000000, "amount": 3500, "currency": "RUB"},
+        {"views": 100000, "amount": 500, "currency": "RUB", "platform": "other"}
+      ],
+      "tags": ["#MellSher", "#меллшер", "#мелсхер"],
+      "caption": "twitch: MellSher #MellSher #меллшер #мелсхер",
+      "submit": "@mellsher_money_bot",
+      "notes": "Упоминание канала в видеоряде и описании. Запрещено упоминать Кирилла 5opka. Учитываются стримы с 10.12.2025."
+    },
+    {
+      "name": "Lida",
+      "login": "lida_stream",
+      "platform": "twitch",
+      "status": "active",
+      "source": "https://t.me/mudotalida/6530",
+      "source_file": "Lida.txt",
+      "tiers": [
+        {"views": 100000, "amount": 700, "currency": "RUB", "platform": "shorts_reels"},
+        {"views": 200000, "amount": 700, "currency": "RUB", "platform": "tiktok"},
+        {"views": 1000000, "amount": 3500, "currency": "RUB", "platform": "tiktok"}
+      ],
+      "tags": ["#lida", "#lida_stream"],
+      "caption": "twitch: lida_stream #lida #lida_stream",
+      "submit": "@Lida_money_bot",
+      "notes": "Только вырезки со стрима. На видео упоминание 'twitch lida_stream', хештеги первыми строками описания."
+    }
+  ]
+}

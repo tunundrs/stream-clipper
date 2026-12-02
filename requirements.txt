@@ -1,0 +1,6 @@
+yt-dlp>=2025.1.1
+faster-whisper>=1.1.0
+requests>=2.32
+google-api-python-client>=2.100
+google-auth-oauthlib>=1.1
+PyNaCl>=1.5

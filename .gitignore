@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets — never commit
+bot.env
+bot_security.json
+chat/inbox.jsonl
+.wrangler/
+
+# Runtime artifacts
+out/
+*.log
+
+# Local ffmpeg build (too large for git; Actions installs ffmpeg via apt)
+tools/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+accounts.json
