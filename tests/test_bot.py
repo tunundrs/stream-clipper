@@ -108,8 +108,10 @@ class BotSmokeTest(unittest.TestCase):
                 self.assertIsNotNone(dest)
                 description = Path(dest).with_suffix(".description.txt")
                 self.assertTrue(description.exists())
-                self.assertIn("twitch: drakeoffc", description.read_text(encoding="utf-8"))
-                self.assertIn("Источник правил", description.read_text(encoding="utf-8"))
+                text = description.read_text(encoding="utf-8")
+                self.assertIn("twitch: drakeoffc", text)
+                self.assertNotIn("Правила выплаты", text)
+                self.assertNotIn("Источник правил", text)
             finally:
                 bot.DB_PATH, bot.OUT = old_db, old_out
 
