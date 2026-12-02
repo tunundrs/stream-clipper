@@ -23,11 +23,8 @@ def _meta(package: Path) -> dict:
 
 
 def _caption(meta: dict) -> str:
-    lines = [meta.get("caption", "")]
-    tags = meta.get("tags") or []
-    if tags and not all(tag.casefold() in (lines[0] or "").casefold() for tag in tags):
-        lines.append(" ".join(tags))
-    return "\n".join(line for line in lines if line).strip()[:1024]
+    # Description is the streamer rule caption only.
+    return (meta.get("caption") or "").strip()[:1024]
 
 
 def _telegram(video: Path, caption: str, profile: dict | None) -> bool:

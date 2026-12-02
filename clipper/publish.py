@@ -12,16 +12,10 @@ from .util import ROOT, ffmpeg, run, slugify
 
 
 def description_text(entry: dict) -> str:
-    caption = rules.caption_for(entry)
-    lines = [caption] if caption else []
-    tags = " ".join(entry.get("tags") or [])
-    if tags and not all(tag.casefold() in caption.casefold() for tag in entry.get("tags") or []):
-        lines.append(tags)
-    if entry.get("submit"):
-        lines.append(f"Сдача на выплату: {entry['submit']}")
-    lines.append(f"Источник правил: {entry.get('source') or '—'}")
-    return "\n".join(line for line in lines if line).strip() + "\n"
-
+    """Return the exact streamer caption line - nothing extra."""
+    caption = rules.caption_for(entry).strip()
+    return (caption + "
+") if caption else ""
 
 def write_description(video_path: Path, entry: dict) -> Path:
     """Put a ready-to-paste description next to the approved clip."""

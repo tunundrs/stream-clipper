@@ -102,7 +102,7 @@ def main() -> int:
     clip = clips[0]
     print(f"[cloud] clip {clip['id']} ({clip['views']} views)")
 
-    model = os.environ.get("RENDER_MODEL", "small")
+    model = os.environ.get("RENDER_MODEL", "medium")
     # For a single full clip there is nothing to re-rank; LLM scoring is used
     # by clipper.highlights when cutting moments out of a long VOD.
     video = run_pipeline(
@@ -115,8 +115,7 @@ def main() -> int:
     package = publish.make_package(video, entry, ROOT / "out" / "publish")
     print(f"[cloud] package: {package}")
 
-    caption = publish.description_text(entry).strip()
-    caption += f"\n{clip['title'][:120]}"
+    caption = rules.caption_for(entry).strip()
     send_video(package / "video.mp4", caption, entry["name"])
     return 0
 

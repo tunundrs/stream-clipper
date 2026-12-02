@@ -110,18 +110,9 @@ def send_clip(chat_id: int, path: Path, meta: dict) -> None:
 
     # Описание берём строго из правил стримера: первая строка, теги, куда сдавать.
     if entry:
-        caption = publish.description_text(entry).strip()
-        caption += f"\n\n{title[:120]}"
+        caption = rules.caption_for(entry).strip()
     else:
-        caption = "\n".join(
-            part
-            for part in (
-                title,
-                f"{meta.get('channel', '')} · {int(meta.get('duration') or 0)}s · "
-                f"{int(meta.get('views') or 0)} views",
-            )
-            if part
-        ).strip()
+        caption = (title or path.stem)[:200]
 
     with db_session() as conn:
         cur = conn.execute(

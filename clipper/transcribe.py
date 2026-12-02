@@ -53,20 +53,30 @@ def load_wav(path: Path) -> np.ndarray:
 
 def transcribe(
     audio_path: Path,
-    model_size: str = "small",
+    model_size: str = "medium",
     language: str | None = None,
 ) -> list[tuple[float, float, str]]:
     """Return word-level tuples (start, end, word)."""
     from faster_whisper import WhisperModel
 
-    model = WhisperModel(model_size, device="cpu", compute_type="int8")
+    # medium/large-v3 are much better for Russian than small; int8 keeps CPU usable.
+    resolved = model_size or "medium"
+    model = WhisperModel(resolved, device="cpu", compute_type="int8")
     audio = load_wav(audio_path)
+    lang = language or "ru"
+    # initial_prompt nudges Whisper to Russian punctuation/lexicon.
+    prompt = "Это русская речь со стрима. Пиши слова правильно, с пунктуацией." if lang.startswith("ru") else None
     segments, _info = model.transcribe(
         audio,
-        language=language or None,
+        language=lang,
         word_timestamps=True,
         vad_filter=True,
+        vad_parameters={"min_silence_duration_ms": 300},
         beam_size=5,
+        best_of=5,
+        temperature=0,
+        condition_on_previous_text=True,
+        initial_prompt=prompt,
     )
 
     words: list[tuple[float, float, str]] = []
