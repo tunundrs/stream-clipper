@@ -581,7 +581,7 @@ def handle_message(msg: dict) -> None:
             return
         JOBS.put(("recent", chat_id, (platform, channel, top, length)))
         send_text(chat_id, f"В очередь: свежий VOD {channel}, нарежу {top} моментов.")
-    elif chat.is_active(chat_id):    elif chat.is_active(chat_id):
+    elif chat.is_active(chat_id):
         username = ((msg.get("from") or {}).get("username") or "").strip()
         message_id = chat.append(chat_id, text, username)
         send_text(chat_id, f"Принял ✓ #{message_id} — передаю агенту.")
