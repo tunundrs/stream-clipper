@@ -216,9 +216,7 @@ def handle_job(job: tuple) -> None:
         vod = videos[0]
         send_text(
             chat_id,
-            f"Нашёл свежий VOD: {vod.get('title','')[:120]}
-{vod['url']}
-Нарезаю моменты...",
+            f"Нашёл свежий VOD: {vod.get('title','')[:120]}\n{vod['url']}\nНарезаю моменты...",
         )
         paths = run_highlights(
             url=vod["url"],
